@@ -1,0 +1,1 @@
+### Ссылка на репозиторий с курсовой работой https://github.com/AleksandraSemyonova/Lotka-Volterra-equations.git
